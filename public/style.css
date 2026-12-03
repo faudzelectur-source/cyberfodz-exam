@@ -3272,3 +3272,24 @@ body.apocalypse .wrap {
   min-height: 100vh !important;
   overflow: visible !important;
 }
+
+.group-credit {
+  margin: 18px auto;
+  padding: 12px;
+  text-align: center;
+  border-top: 1px solid #702020;
+  border-bottom: 1px solid #702020;
+}
+
+.group-credit h3 {
+  color: #ff4545;
+  letter-spacing: 4px;
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+.group-credit p {
+  color: #ffe0e0;
+  font-size: 12px;
+  margin: 5px 0;
+}
